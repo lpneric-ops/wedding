@@ -1,4 +1,3 @@
-[index.html](https://github.com/user-attachments/files/29181072/index.html)
 # wedding<!DOCTYPE html>
 <html lang="zh-TW" class="scroll-smooth">
 <head>
